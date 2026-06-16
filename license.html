@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Driving License - BCTA</title>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Font Awesome 6 -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    crossorigin="anonymous"
+  />
+
+  <link rel="stylesheet" href="css/license.css" />
+</head>
+<body>
+
+  <!-- =============================================
+       PHONE FRAME WRAPPER
+       ============================================= -->
+  <div class="phone-frame">
+
+
+
+    <!-- =============================================
+         MAIN CONTENT — LICENSE DISPLAY
+         ============================================= -->
+    <main class="main-content" role="main">
+      <h1 class="page-title">Your License</h1>
+
+      <!-- License Card - Front -->
+      <div class="license-card license-card--front">
+        <img src="images/card.png" alt="License Card" class="license-card-overlay">
+        <div class="card-watermark">
+          <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=Bhutan%20dragon%20emblem%20traditional%20design&image_size=square" alt="Dragon Watermark" class="dragon-watermark">
+        </div>
+        
+        <div class="license-dzongkha">༄༅། དཔལ་ལྡན་འབྲུག་པའི་རྒྱལ་ཁབ།</div>
+        <div class="license-kingdom">KINGDOM OF BHUTAN</div>
+        <div class="license-type">DRIVING LICENSE</div>
+        
+        <div class="license-body">
+          <div class="license-left">
+            <div class="license-photo">
+              <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=passport%20photo%20of%20Bhutanese%20man%20in%20traditional%20clothing&image_size=square" 
+                   alt="License photo" 
+                   class="photo-img" />
+            </div>
+            <div class="offences-section">
+              <div class="offences-label">OFFENCES</div>
+              <div class="offences-boxes">
+                <div class="offence-box"></div>
+                <div class="offence-box"></div>
+                <div class="offence-box"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="license-right">
+            <div class="license-name">Ugyen Lhendup</div>
+            <div class="license-details">
+              <div class="detail-row">
+                <span class="detail-label">CID:</span>
+                <span class="detail-value">11510004571</span>
+              </div>
+              <div class="detail-row">
+                <span class="detail-label">DOB:</span>
+                <span class="detail-value">01-11-2006</span>
+              </div>
+              <div class="detail-row">
+                <span class="detail-label">Blood Group:</span>
+                <span class="detail-value">O+</span>
+              </div>
+              <div class="detail-row">
+                <span class="detail-label">IID:</span>
+                <span class="detail-value">10-06-2025</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="license-far-right">
+            <div class="detail-label-green">License No</div>
+            <div class="detail-value-bold">G-27241</div>
+            <div class="detail-label-plain">Issued:</div>
+            <div class="detail-value-sm">10-06-2025</div>
+            <div class="detail-label-green">Validity:</div>
+            <div class="detail-value-sm">10-06-2035</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- License Card - Back -->
+      <div class="license-card license-card--back">
+        <img src="images/back.png" alt="License Card Back" class="license-card-overlay">
+        <div class="card-watermark card-watermark--dragon"></div>
+        
+        <div class="drive-types-title">AUTHORIZED DRIVE TYPES</div>
+        <div class="drive-type-item">
+          <i class="fas fa-check drive-check"></i>
+          <span class="drive-type-label">Light Vehicle</span>
+        </div>
+        
+        <div class="dragon-placeholder">
+          <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=Bhutan%20dragon%20emblem%20traditional%20design&image_size=square" 
+               alt="Dragon emblem" 
+               class="dragon-img" />
+        </div>
+        
+        <div class="barcode-wrap">
+          <div class="barcode-placeholder">
+            <div class="barcode-lines"></div>
+          </div>
+          <div class="barcode-number">G-27241</div>
+        </div>
+      </div>
+
+      <!-- License Validity Section -->
+      <div class="validity-section">
+        <div class="validity-title">License Validity</div>
+        <div class="validity-body">
+          <div class="validity-info">
+            <div class="validity-col">
+              <div class="validity-label">Valid Till</div>
+              <div class="validity-date">10-06-2035</div>
+            </div>
+            <div class="validity-col">
+              <div class="validity-label">Status</div>
+              <div class="validity-status">ACTIVE</div>
+            </div>
+          </div>
+          <div class="validity-check">
+            <i class="fas fa-check validity-check-icon"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- View Offences Button -->
+      <button class="offences-btn">
+        <div class="offences-btn-icon">
+          <i class="fas fa-times-circle"></i>
+        </div>
+        <span class="offences-btn-text">View Offences</span>
+      </button>
+    </main>
+
+    <!-- =============================================
+         BOTTOM NAVIGATION
+         ============================================= -->
+    <nav class="bottom-nav" role="navigation" aria-label="Main Navigation">
+      <ul class="bottom-nav-list">
+        <!-- Home -->
+        <li class="nav-item">
+          <a href="index.html" class="nav-link">
+            <i class="fas fa-home nav-icon"></i>
+            <span class="nav-label">Home</span>
+          </a>
+        </li>
+
+        <!-- License (Active) -->
+        <li class="nav-item nav-item--active">
+          <a href="license.html" class="nav-link" aria-current="page">
+            <div class="nav-active-box">
+              <i class="fas fa-id-card nav-icon"></i>
+            </div>
+            <span class="nav-label">License</span>
+          </a>
+        </li>
+
+        <!-- Vehicle -->
+        <li class="nav-item">
+          <a href="#" class="nav-link">
+            <i class="fas fa-car nav-icon"></i>
+            <span class="nav-label">Vehicle</span>
+          </a>
+        </li>
+
+        <!-- Menu -->
+        <li class="nav-item">
+          <a href="#" class="nav-link">
+            <i class="fas fa-bars nav-icon"></i>
+            <span class="nav-label">Menu</span>
+          </a>
+        </li>
+      </ul>
+
+      <!-- iOS Home Indicator -->
+      <div class="home-indicator" aria-hidden="true"></div>
+    </nav>
+  </div>
+  <!-- /.phone-frame -->
+</body>
+</html>

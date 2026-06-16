@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BCTA – Online Services</title>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Font Awesome 6 -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    crossorigin="anonymous"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- =============================================
+       PHONE FRAME WRAPPER
+       ============================================= -->
+  <div class="phone-frame">
+
+    <!-- =============================================
+         HEADER
+         ============================================= -->
+    <header class="app-header">
+      <div class="header-inner">
+
+        <!-- Logo -->
+        <div class="header-logo-wrap">
+          <img
+            src="images/logo.png"
+            alt="BCTA Logo"
+            class="header-logo-img"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <!-- Fallback if image is missing -->
+          <div class="header-logo-fallback" style="display:none;" aria-hidden="true">
+            <i class="fas fa-building-columns"></i>
+          </div>
+        </div>
+
+        <!-- Title & Subtitle -->
+        <div class="header-text">
+          <h1 class="header-title">Online Services</h1>
+          <p class="header-subtitle">Bhutan Construction and Transport Authority</p>
+        </div>
+
+      </div>
+
+      <!-- Divider -->
+      <div class="header-divider" aria-hidden="true"></div>
+    </header>
+
+    <!-- =============================================
+         MAIN CONTENT — SERVICE GRID
+         ============================================= -->
+    <main class="main-content" role="main">
+      <div class="services-grid">
+
+        <!-- Card 1: Vehicle -->
+        <article class="service-card" tabindex="0" role="button" aria-label="Vehicle services">
+          <div class="card-icon-wrap">
+            <i class="fas fa-car card-icon" aria-hidden="true"></i>
+          </div>
+          <h2 class="card-title">Vehicle</h2>
+          <p class="card-subtitle">renewals, replacements, transfers, rwc</p>
+        </article>
+
+        <!-- Card 2: Driving License -->
+        <article class="service-card" tabindex="0" role="button" aria-label="Driving License services" onclick="window.location.href='license.html'">
+          <div class="card-icon-wrap">
+            <i class="fas fa-id-card card-icon" aria-hidden="true"></i>
+          </div>
+          <h2 class="card-title">Driving License</h2>
+          <p class="card-subtitle">renewals, replacements</p>
+        </article>
+
+        <!-- Card 3: Learner License -->
+        <article class="service-card" tabindex="0" role="button" aria-label="Learner License services">
+          <div class="card-icon-wrap">
+            <i class="fas fa-address-card card-icon" aria-hidden="true"></i>
+          </div>
+          <h2 class="card-title">Learner License</h2>
+          <p class="card-subtitle">new, renewals, replacements</p>
+        </article>
+
+        <!-- Card 4: Pay Fine -->
+        <article class="service-card" tabindex="0" role="button" aria-label="Pay Fine">
+          <div class="card-icon-wrap">
+            <i class="fas fa-triangle-exclamation card-icon" aria-hidden="true"></i>
+          </div>
+          <h2 class="card-title">Pay Fine</h2>
+          <p class="card-subtitle">make payment for traffic infringements (offences)</p>
+        </article>
+
+        <!-- Card 5: Driving Test -->
+        <article class="service-card" tabindex="0" role="button" aria-label="Book Driving Test">
+          <div class="card-icon-wrap">
+            <i class="fas fa-calendar-days card-icon" aria-hidden="true"></i>
+          </div>
+          <h2 class="card-title">Driving Test</h2>
+          <p class="card-subtitle">book driving test</p>
+        </article>
+
+        <!-- Card 6: eTest Login -->
+        <article class="service-card" tabindex="0" role="button" aria-label="eTest Login">
+          <div class="card-icon-wrap">
+            <i class="fas fa-book-open-reader card-icon" aria-hidden="true"></i>
+          </div>
+          <h2 class="card-title">eTest Login</h2>
+          <p class="card-subtitle">login to take theory test</p>
+        </article>
+
+        <!-- Card 7: Make Payment -->
+        <article class="service-card" tabindex="0" role="button" aria-label="Make Payment">
+          <div class="card-icon-wrap">
+            <i class="fas fa-credit-card card-icon" aria-hidden="true"></i>
+          </div>
+          <h2 class="card-title">Make Payment</h2>
+          <p class="card-subtitle">pay online using application number</p>
+        </article>
+
+        <!-- Card 8: Payment Receipt -->
+        <article class="service-card" tabindex="0" role="button" aria-label="Payment Receipt">
+          <div class="card-icon-wrap">
+            <i class="fas fa-file-invoice card-icon" aria-hidden="true"></i>
+          </div>
+          <h2 class="card-title">Payment Receipt</h2>
+          <p class="card-subtitle">track application / generate payment receipt</p>
+        </article>
+
+      </div>
+    </main>
+
+    <!-- =============================================
+         BOTTOM NAVIGATION
+         ============================================= -->
+    <nav class="bottom-nav" role="navigation" aria-label="Main Navigation">
+      <ul class="bottom-nav-list">
+
+        <!-- Home (Active) -->
+        <li class="nav-item nav-item--active">
+          <a href="#" class="nav-link" aria-current="page">
+            <i class="fas fa-house nav-icon" aria-hidden="true"></i>
+            <span class="nav-label">Home</span>
+          </a>
+        </li>
+
+        <!-- License -->
+        <li class="nav-item">
+          <a href="license.html" class="nav-link">
+            <i class="fas fa-id-card nav-icon" aria-hidden="true"></i>
+            <span class="nav-label">License</span>
+          </a>
+        </li>
+
+        <!-- Vehicle -->
+        <li class="nav-item">
+          <a href="#" class="nav-link">
+            <i class="fas fa-car nav-icon" aria-hidden="true"></i>
+            <span class="nav-label">Vehicle</span>
+          </a>
+        </li>
+
+        <!-- Menu -->
+        <li class="nav-item">
+          <a href="#" class="nav-link">
+            <i class="fas fa-bars nav-icon" aria-hidden="true"></i>
+            <span class="nav-label">Menu</span>
+          </a>
+        </li>
+
+      </ul>
+
+      <!-- iOS Home Indicator -->
+      <div class="home-indicator" aria-hidden="true"></div>
+    </nav>
+
+  </div>
+  <!-- /.phone-frame -->
+
+</body>
+</html>

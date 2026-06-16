@@ -1,0 +1,899 @@
+/* ================================================================ 
+   BCTA – Your License Page — license.css 
+   Continuation of main design system 
+   Mobile-First | Dark Theme License View 
+   ================================================================ */ 
+ 
+/* ---------------------------------------------------------------- 
+   CSS CUSTOM PROPERTIES 
+   ---------------------------------------------------------------- */ 
+:root { 
+  /* Page */ 
+  --clr-page-bg:          #121212; 
+  --clr-surface:          #1e1e2e; 
+ 
+  /* Status Bar */ 
+  --clr-status-bar:       #7B52AB; 
+  --clr-status-text:      #ffffff; 
+ 
+  /* License Card */ 
+  --clr-card-bg:          #b8bab8; 
+  --clr-card-border:      #909090; 
+  --clr-card-text:        #1a1a1a; 
+  --clr-card-text-light:  #333333; 
+  --clr-card-name:        #1a1a1a; 
+  --clr-license-green:    #2a6e2a; 
+ 
+  /* Validity Section */ 
+  --clr-validity-bg:      #1a1a2e; 
+  --clr-validity-title:   #ffffff; 
+  --clr-validity-label:   #cccccc; 
+  --clr-validity-date:    #ffffff; 
+  --clr-validity-active:  #00cc44; 
+  --clr-check-circle:     transparent; 
+  --clr-check-border:     #00cc44; 
+  --clr-check-icon:       #00cc44; 
+ 
+  /* Offences Button */ 
+  --clr-offences-bg:      #ffffff; 
+  --clr-offences-text:    #1a1a1a; 
+  --clr-offences-icon:    #1a1a1a; 
+ 
+  /* Offences Boxes */ 
+  --clr-offence-box:      #cc0000; 
+ 
+  /* Bottom Nav */ 
+  --clr-nav-bg:           #1a1a1a; 
+  --clr-nav-active:       #ffffff; 
+  --clr-nav-inactive:     #777777; 
+  --clr-nav-active-box:   #2a2a3a; 
+ 
+  /* Text */ 
+  --clr-page-title:       #ffffff; 
+ 
+  /* Typography */ 
+  --font:                 'Inter', sans-serif; 
+ 
+  /* Spacing */ 
+  --sp-xs:   4px; 
+  --sp-sm:   8px; 
+  --sp-md:   12px; 
+  --sp-lg:   16px; 
+  --sp-xl:   20px; 
+  --sp-2xl:  24px; 
+ 
+  /* Border Radius */ 
+  --radius-card:     14px; 
+  --radius-btn:      12px; 
+ 
+  /* Layout */ 
+  --status-bar-height:  32px; 
+  --bottom-nav-height:  72px; 
+} 
+ 
+/* ---------------------------------------------------------------- 
+   RESET 
+   ---------------------------------------------------------------- */ 
+*, 
+*::before, 
+*::after { 
+  box-sizing: border-box; 
+  margin:     0; 
+  padding:    0; 
+} 
+ 
+html { 
+  -webkit-text-size-adjust: 100%; 
+} 
+ 
+body { 
+  font-family:      var(--font); 
+  background-color: #4a2080; 
+  min-height:       100vh; 
+  display:          flex; 
+  justify-content:  center; 
+  align-items:      flex-start; 
+  overflow-x:       hidden; 
+} 
+ 
+ul  { list-style: none; } 
+a   { text-decoration: none; color: inherit; } 
+img { display: block; max-width: 100%; } 
+ 
+/* ---------------------------------------------------------------- 
+   PHONE FRAME 
+   ---------------------------------------------------------------- */ 
+.phone-frame { 
+  width:            100%; 
+  max-width:        430px; 
+  min-height:       100vh; 
+  background-color: var(--clr-page-bg); 
+  display:          flex; 
+  flex-direction:   column; 
+  position:         relative; 
+  overflow:         hidden; 
+} 
+ 
+/* ---------------------------------------------------------------- 
+   STATUS BAR 
+   ---------------------------------------------------------------- */ 
+.status-bar { 
+  width:            100%; 
+  height:           var(--status-bar-height); 
+  background-color: var(--clr-status-bar); 
+  display:          flex; 
+  align-items:      center; 
+  justify-content:  space-between; 
+  padding:          0 var(--sp-lg); 
+  flex-shrink:      0; 
+} 
+ 
+.status-time { 
+  font-size:      15px; 
+  font-weight:    600; 
+  color:          var(--clr-status-text); 
+  letter-spacing: 0.5px; 
+} 
+ 
+.status-icons { 
+  display:     flex; 
+  align-items: center; 
+  gap:         6px; 
+  color:       var(--clr-status-text); 
+} 
+ 
+.status-kb { 
+  display:        flex; 
+  flex-direction: column; 
+  align-items:    flex-end; 
+  line-height:    1.1; 
+} 
+ 
+.kb-num { 
+  font-size: 9px; 
+  color:     var(--clr-status-text); 
+} 
+ 
+.kb-unit { 
+  font-size: 8px; 
+  color:     var(--clr-status-text); 
+} 
+ 
+.status-battery { 
+  display:     flex; 
+  align-items: center; 
+  gap:         2px; 
+  font-size:   11px; 
+  color:       var(--clr-status-text); 
+} 
+ 
+.battery-pct { 
+  font-size: 11px; 
+} 
+ 
+.status-icons .fa-wifi, 
+.status-icons .fa-signal, 
+.status-icons .fa-battery-half { 
+  font-size: 13px; 
+} 
+ 
+/* ---------------------------------------------------------------- 
+   MAIN CONTENT 
+   ---------------------------------------------------------------- */ 
+.main-content { 
+  flex:             1; 
+  overflow-y:       auto; 
+  padding:          var(--sp-xl) var(--sp-lg); 
+  padding-bottom:   calc(var(--bottom-nav-height) + var(--sp-xl)); 
+  background-color: var(--clr-page-bg); 
+  display:          flex; 
+  flex-direction:   column; 
+  gap:              var(--sp-md); 
+} 
+ 
+/* ---------------------------------------------------------------- 
+   PAGE TITLE 
+   ---------------------------------------------------------------- */ 
+.page-title { 
+  font-size:      26px; 
+  font-weight:    400; 
+  color:          var(--clr-page-title); 
+  letter-spacing: -0.3px; 
+  margin-bottom:  var(--sp-sm); 
+} 
+ 
+/* ---------------------------------------------------------------- 
+   LICENSE CARD — SHARED STYLES 
+   ---------------------------------------------------------------- */ 
+.license-card { 
+  background-color: var(--clr-card-bg); 
+  border:           1px solid var(--clr-card-border); 
+  border-radius:    var(--radius-card); 
+  overflow:         hidden; 
+  position:         relative; 
+  width:            100%; 
+  aspect-ratio:     2308 / 1540; 
+ 
+  /* Subtle texture via gradient overlay */ 
+  background-image: 
+    repeating-linear-gradient( 
+      0deg, 
+      transparent, 
+      transparent 18px, 
+      rgba(255,255,255,0.04) 18px, 
+      rgba(255,255,255,0.04) 19px 
+    ), 
+    repeating-linear-gradient( 
+      90deg, 
+      transparent, 
+      transparent 18px, 
+      rgba(255,255,255,0.04) 18px, 
+      rgba(255,255,255,0.04) 19px 
+    ); 
+  background-color: #b4b6b4; 
+} 
+ 
+/* ---- License Card Overlay ---- */ 
+.license-card-overlay { 
+  position: absolute; 
+  top: 0; 
+  left: 0; 
+  width: 100%; 
+  height: 100%; 
+  object-fit: fill; 
+  z-index: 10; 
+  pointer-events: none; 
+}
+
+/* ---- Watermark Decorative Ring ---- */ 
+.card-watermark { 
+  position:      absolute; 
+  right:         -20px; 
+  top:           50%; 
+  transform:     translateY(-50%); 
+  width:         300px; 
+  height:        300px; 
+  pointer-events: none; 
+  z-index:        0; 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+}
+
+.dragon-watermark { 
+  width: 100%; 
+  height: 100%; 
+  object-fit: contain; 
+  opacity: 0.25; 
+} 
+ 
+/* ---------------------------------------------------------------- 
+   LICENSE CARD — FRONT 
+   ---------------------------------------------------------------- */ 
+.license-card--front { 
+  padding: var(--sp-md) var(--sp-md) var(--sp-lg); 
+} 
+ 
+/* Dzongkha Script */ 
+.license-dzongkha { 
+  font-size:      11px; 
+  color:          #2a2a2a; 
+  text-align:     center; 
+  letter-spacing: 0.5px; 
+  margin-bottom:  2px; 
+  position:       relative; 
+  z-index:        1; 
+} 
+ 
+/* Kingdom of Bhutan */ 
+.license-kingdom { 
+  font-size:      15px; 
+  font-weight:    700; 
+  color:          #111111; 
+  text-align:     center; 
+  letter-spacing: 1.5px; 
+  position:       relative; 
+  z-index:        1; 
+} 
+ 
+/* Driving License */ 
+.license-type { 
+  font-size:      13px; 
+  font-weight:    400; 
+  color:          #222222; 
+  text-align:     center; 
+  letter-spacing: 2px; 
+  margin-bottom:  var(--sp-sm); 
+  position:       relative; 
+  z-index:        1; 
+} 
+ 
+/* License Body: 3-column layout */ 
+.license-body { 
+  display:   flex; 
+  gap:       var(--sp-sm); 
+  position:  relative; 
+  z-index:   1; 
+  align-items: flex-start; 
+} 
+ 
+/* ---- Left Column: Photo + Offences ---- */ 
+.license-left { 
+  display:        flex; 
+  flex-direction: column; 
+  gap:            var(--sp-sm); 
+  flex-shrink:    0; 
+} 
+ 
+/* Photo Box */ 
+.license-photo { 
+  width:        90px; 
+  height:       110px; 
+  border:       2px solid #777; 
+  border-radius: 4px; 
+  overflow:     hidden; 
+  background:   #888; 
+  display:      flex; 
+  align-items:  center; 
+  justify-content: center; 
+  flex-shrink:  0; 
+} 
+ 
+.photo-img { 
+  width:      100%; 
+  height:     100%; 
+  object-fit: cover; 
+} 
+ 
+.photo-placeholder { 
+  width:           100%; 
+  height:          100%; 
+  display:         flex; 
+  align-items:     center; 
+  justify-content: center; 
+  font-size:       36px; 
+  color:           #555; 
+  background:      #999; 
+} 
+ 
+/* Offences Block */ 
+.offences-section { 
+  display:        flex; 
+  flex-direction: column; 
+  gap:            3px; 
+} 
+ 
+.offences-label { 
+  font-size:      10px; 
+  font-weight:    700; 
+  color:          var(--clr-offence-box); 
+  letter-spacing: 0.5px; 
+} 
+ 
+.offences-boxes { 
+  display: flex; 
+  gap:     4px; 
+} 
+ 
+.offence-box { 
+  display:       block; 
+  width:         22px; 
+  height:        22px; 
+  border:        2px solid var(--clr-offence-box); 
+  border-radius: 2px; 
+} 
+ 
+/* ---- Middle Column: License Details ---- */ 
+.license-right { 
+  display:        flex; 
+  flex-direction: column; 
+  gap:            2px; 
+  flex:           1; 
+  min-width:      0; 
+} 
+ 
+.license-name { 
+  font-size:      14px; 
+  font-weight:    700; 
+  color:          #111111; 
+  margin-bottom:  4px; 
+  white-space:    nowrap; 
+} 
+ 
+.license-details { 
+  display:        flex; 
+  flex-direction: column; 
+  gap:            2px; 
+} 
+ 
+.detail-row { 
+  display: flex; 
+  gap:     4px; 
+} 
+ 
+.detail-row--split { 
+  display: flex; 
+  gap:     8px; 
+} 
+ 
+.detail-col { 
+  display: flex; 
+  gap:     2px; 
+} 
+ 
+.detail-label { 
+  font-size:   11px; 
+  font-weight: 600; 
+  color:       #1a1a1a; 
+  white-space: nowrap; 
+} 
+ 
+.detail-value { 
+  font-size:   11px; 
+  font-weight: 400; 
+  color:       #1a1a1a; 
+  white-space: nowrap; 
+} 
+ 
+/* ---- Far Right Column: License No, Issued, Validity ---- */ 
+.license-far-right { 
+  display:        flex; 
+  flex-direction: column; 
+  flex-shrink:    0; 
+  min-width:      70px; 
+} 
+ 
+.detail-label-green { 
+  font-size:      11px; 
+  font-weight:    600; 
+  color:          #1a6e1a; 
+  white-space:    nowrap; 
+} 
+ 
+.detail-value-bold { 
+  font-size:   12px; 
+  font-weight: 700; 
+  color:       #111111; 
+} 
+ 
+.detail-label-plain { 
+  font-size:   11px; 
+  font-weight: 500; 
+  color:       #1a1a1a; 
+} 
+ 
+.detail-value-sm { 
+  font-size:   11px; 
+  font-weight: 400; 
+  color:       #1a1a1a; 
+} 
+ 
+/* ---------------------------------------------------------------- 
+   LICENSE CARD — BACK 
+   ---------------------------------------------------------------- */ 
+.license-card--back { 
+  padding:        var(--sp-md); 
+  display:        flex; 
+  flex-direction: column; 
+  gap:            var(--sp-sm); 
+  min-height:     260px; 
+} 
+ 
+/* Dragon watermark overlay (back of card) */ 
+.card-watermark--dragon { 
+  top:       50%; 
+  right:     50%; 
+  transform: translate(50%, -50%); 
+  width:     200px; 
+  height:    200px; 
+  border:    none; 
+  box-shadow: 
+    0 0 0 20px rgba(255,255,255,0.07), 
+    0 0 0 50px rgba(255,255,255,0.04), 
+    0 0 0 80px rgba(255,255,255,0.02); 
+} 
+ 
+/* Authorized Drive Types Title */ 
+.drive-types-title { 
+  font-size:      13px; 
+  font-weight:    700; 
+  color:          #111111; 
+  text-align:     center; 
+  letter-spacing: 1.5px; 
+  position:       relative; 
+  z-index:        1; 
+} 
+ 
+/* Drive Type Item */ 
+.drive-type-item { 
+  display:     flex; 
+  align-items: center; 
+  gap:         var(--sp-sm); 
+  position:    relative; 
+  z-index:     1; 
+} 
+ 
+.drive-check { 
+  font-size: 13px; 
+  color:     #1a1a1a; 
+} 
+ 
+.drive-type-label { 
+  font-size:   13px; 
+  font-weight: 400; 
+  color:       #1a1a1a; 
+} 
+ 
+/* Dragon Image Placeholder */ 
+.dragon-placeholder { 
+  flex:            1; 
+  display:         flex; 
+  align-items:     center; 
+  justify-content: center; 
+  position:        relative; 
+  z-index:         1; 
+  min-height:      100px; 
+} 
+ 
+.dragon-img { 
+  max-width:  120px; 
+  max-height: 120px; 
+  object-fit: contain; 
+  opacity:    0.7; 
+} 
+ 
+/* Barcode */ 
+.barcode-wrap { 
+  display:        flex; 
+  flex-direction: column; 
+  align-items:    center; 
+  gap:            4px; 
+  position:       relative; 
+  z-index:        1; 
+  margin-top:     auto; 
+} 
+ 
+.barcode-placeholder { 
+  width:  100%; 
+  height: 50px; 
+  overflow: hidden; 
+} 
+ 
+/* CSS-only barcode simulation */ 
+.barcode-lines { 
+  width:  100%; 
+  height: 50px; 
+  background-image: 
+    repeating-linear-gradient( 
+      90deg, 
+      #111 0px,   #111 2px, 
+      #bbb 2px,   #bbb 4px, 
+      #111 4px,   #111 5px, 
+      #bbb 5px,   #bbb 8px, 
+      #111 8px,   #111 11px, 
+      #bbb 11px,  #bbb 12px, 
+      #111 12px,  #111 14px, 
+      #bbb 14px,  #bbb 16px, 
+      #111 16px,  #111 18px, 
+      #bbb 18px,  #bbb 19px, 
+      #111 19px,  #111 22px, 
+      #bbb 22px,  #bbb 24px, 
+      #111 24px,  #111 25px, 
+      #bbb 25px,  #bbb 27px, 
+      #111 27px,  #111 30px, 
+      #bbb 30px,  #bbb 32px, 
+      #111 32px,  #111 33px, 
+      #bbb 33px,  #bbb 36px, 
+      #111 36px,  #111 38px, 
+      #bbb 38px,  #bbb 40px, 
+      #111 40px,  #111 42px, 
+      #bbb 42px,  #bbb 44px, 
+      #111 44px,  #111 46px, 
+      #bbb 46px,  #bbb 48px, 
+      #111 48px,  #111 50px, 
+      #bbb 50px,  #bbb 52px, 
+      #111 52px,  #111 54px, 
+      #bbb 54px,  #bbb 56px, 
+      #111 56px,  #111 58px, 
+      #bbb 58px,  #bbb 60px, 
+      #111 60px,  #111 62px, 
+      #bbb 62px,  #bbb 64px, 
+      #111 64px,  #111 65px, 
+      #bbb 65px,  #bbb 68px, 
+      #111 68px,  #111 70px, 
+      #bbb 70px,  #bbb 72px, 
+      #111 72px,  #111 75px, 
+      #bbb 75px,  #bbb 77px, 
+      #111 77px,  #111 78px, 
+      #bbb 78px,  #bbb 80px 
+    ); 
+  background-repeat: repeat-x; 
+} 
+ 
+.barcode-number { 
+  font-size:      13px; 
+  font-weight:    400; 
+  color:          #111111; 
+  letter-spacing: 3px; 
+} 
+ 
+/* ---------------------------------------------------------------- 
+   LICENSE VALIDITY SECTION 
+   ---------------------------------------------------------------- */ 
+.validity-section { 
+  background-color: var(--clr-validity-bg); 
+  border-radius:    var(--radius-card); 
+  padding:          var(--sp-lg) var(--sp-lg); 
+} 
+ 
+.validity-title { 
+  font-size:      15px; 
+  font-weight:    700; 
+  color:          var(--clr-validity-title); 
+  margin-bottom:  var(--sp-md); 
+} 
+ 
+.validity-body { 
+  display:         flex; 
+  align-items:     center; 
+  justify-content: space-between; 
+} 
+ 
+.validity-info { 
+  display: flex; 
+  gap:     var(--sp-2xl); 
+} 
+ 
+.validity-col { 
+  display:        flex; 
+  flex-direction: column; 
+  gap:            2px; 
+} 
+ 
+.validity-label { 
+  font-size:   13px; 
+  font-weight: 400; 
+  color:       var(--clr-validity-label); 
+} 
+ 
+.validity-date { 
+  font-size:   16px; 
+  font-weight: 700; 
+  color:       var(--clr-validity-date); 
+} 
+ 
+.validity-status { 
+  font-size:      16px; 
+  font-weight:    700; 
+  color:          var(--clr-validity-active); 
+  letter-spacing: 0.5px; 
+} 
+ 
+/* Green Check Circle */ 
+.validity-check { 
+  width:           44px; 
+  height:          44px; 
+  border-radius:   50%; 
+  border:          2.5px solid var(--clr-check-border); 
+  display:         flex; 
+  align-items:     center; 
+  justify-content: center; 
+  flex-shrink:     0; 
+} 
+ 
+.validity-check-icon { 
+  font-size: 20px; 
+  color:     var(--clr-check-icon); 
+} 
+ 
+/* ---------------------------------------------------------------- 
+   VIEW OFFENCES BUTTON 
+   ---------------------------------------------------------------- */ 
+.offences-btn { 
+  width:           100%; 
+  background-color: var(--clr-offences-bg); 
+  border:          none; 
+  border-radius:   var(--radius-btn); 
+  padding:         var(--sp-lg) var(--sp-lg); 
+  display:         flex; 
+  align-items:     center; 
+  gap:             var(--sp-lg); 
+  cursor:          pointer; 
+  transition:      background-color 0.15s ease; 
+  outline:         none; 
+} 
+ 
+.offences-btn:hover { 
+  background-color: #f5f5f5; 
+} 
+ 
+.offences-btn:active { 
+  background-color: #ebebeb; 
+} 
+ 
+.offences-btn:focus-visible { 
+  outline:        2px solid #7B52AB; 
+  outline-offset: 2px; 
+} 
+ 
+.offences-btn-icon { 
+  font-size: 26px; 
+  color:     var(--clr-offences-icon); 
+  display:   flex; 
+  align-items: center; 
+} 
+ 
+/* Style the times-circle with dark filled look */ 
+.offences-btn-icon .fa-times-circle { 
+  background:    #1a1a1a; 
+  color:         #ffffff; 
+  border-radius: 50%; 
+  font-size:     26px; 
+} 
+ 
+.offences-btn-text { 
+  font-size:   18px; 
+  font-weight: 400; 
+  color:       var(--clr-offences-text); 
+} 
+ 
+/* ---------------------------------------------------------------- 
+   BOTTOM NAVIGATION 
+   ---------------------------------------------------------------- */ 
+.bottom-nav { 
+  width:            100%; 
+  background-color: var(--clr-nav-bg); 
+  flex-shrink:      0; 
+  padding-top:      var(--sp-xs); 
+  position:         sticky; 
+  bottom:           0; 
+  left:             0; 
+  z-index:          100; 
+} 
+ 
+.bottom-nav-list { 
+  display:         flex; 
+  align-items:     flex-start; 
+  justify-content: space-around; 
+  width:           100%; 
+} 
+ 
+/* Nav Item */ 
+.nav-item { 
+  flex:    1; 
+  display: flex; 
+} 
+ 
+.nav-link { 
+  display:         flex; 
+  flex-direction:  column; 
+  align-items:     center; 
+  justify-content: flex-start; 
+  gap:             4px; 
+  padding:         var(--sp-sm) var(--sp-xs); 
+  width:           100%; 
+  color:           var(--clr-nav-inactive); 
+  transition:      color 0.15s ease; 
+} 
+ 
+/* Inactive hover */ 
+.nav-link:hover { 
+  color: var(--clr-nav-active); 
+} 
+ 
+/* Active: License tab */ 
+.nav-item--active .nav-link { 
+  color: var(--clr-nav-active); 
+} 
+ 
+/* Active icon box highlight */ 
+.nav-active-box { 
+  background-color: var(--clr-nav-active-box); 
+  border-radius:    8px; 
+  padding:          4px 16px; 
+  display:          flex; 
+  align-items:      center; 
+  justify-content:  center; 
+} 
+ 
+.nav-icon { 
+  font-size:   24px; 
+  line-height: 1; 
+} 
+ 
+.nav-label { 
+  font-size:      11px; 
+  font-weight:    400; 
+  line-height:    1; 
+  white-space:    nowrap; 
+  letter-spacing: 0.1px; 
+} 
+ 
+/* iOS Home Indicator */ 
+.home-indicator { 
+  display:          block; 
+  width:            110px; 
+  height:           4px; 
+  background-color: rgba(255, 255, 255, 0.25); 
+  border-radius:    2px; 
+  margin:           6px auto 5px; 
+} 
+ 
+/* ================================================================ 
+   RESPONSIVE BREAKPOINTS 
+   ================================================================ */ 
+ 
+/* ------ 320px – Very Small Mobile ------ */ 
+@media (max-width: 320px) { 
+  .license-photo { 
+    width:  70px; 
+    height: 88px; 
+  } 
+ 
+  .page-title { 
+    font-size: 22px; 
+  } 
+ 
+  .license-name { 
+    font-size: 12px; 
+  } 
+ 
+  .detail-value, 
+  .detail-label, 
+  .detail-value-sm, 
+  .detail-label-plain, 
+  .detail-label-green { 
+    font-size: 9px; 
+  } 
+ 
+  .license-far-right { 
+    min-width: 58px; 
+  } 
+} 
+ 
+/* ------ 768px – Tablet ---- */ 
+@media (min-width: 768px) { 
+  body { 
+    background: linear-gradient(160deg, #5a3280 0%, #9068C0 60%, #c0a0e0 100%); 
+    align-items: center; 
+    min-height:  100vh; 
+    padding:     40px 0; 
+  } 
+ 
+  .phone-frame { 
+    max-width:     430px; 
+    min-height:    900px; 
+    border-radius: 40px; 
+    overflow:      hidden; 
+    box-shadow: 
+      0 30px 70px rgba(0, 0, 0, 0.45), 
+      0 0 0 1px rgba(255, 255, 255, 0.08); 
+  } 
+ 
+  .status-bar { 
+    border-radius: 40px 40px 0 0; 
+  } 
+ 
+  .bottom-nav { 
+    border-radius: 0 0 40px 40px; 
+  } 
+} 
+ 
+/* ------ 1024px – Laptop ------ */ 
+@media (min-width: 1024px) { 
+  body { padding: 52px 0; } 
+ 
+  .phone-frame { min-height: 920px; } 
+} 
+ 
+/* ------ 1440px – Desktop ------ */ 
+@media (min-width: 1440px) { 
+  body { padding: 60px 0; } 
+ 
+  .phone-frame { min-height: 940px; } 
+} 
+ 
+/* ------ 1920px – Wide ------ */ 
+@media (min-width: 1920px) { 
+  body { padding: 72px 0; } 
+}
